@@ -17,7 +17,7 @@ interface WriteTemplateInput {
   title: string;
 }
 export function writeTemplate({ year, day, outputDir, title }: WriteTemplateInput): void {
-  const README_TEMPLATE = `[${title}](https://adventofcode.com/${year}/day/${day} "${title}")
+  const README_TEMPLATE = `[${title}](https://adventofcode.com/${year}/day/${day} '${title}')
 
 \`\`\`shell
 npx oxnode task.ts
@@ -29,9 +29,9 @@ npx oxnode task.ts
   const TASK_TEMPLATE = `import { toLines } from '../../lib/parse-input';
 import { timing } from '../../lib/timing';
 
-function part1(input: string[]) {}
+function part1(_input: string[]) {}
 
-function part2(input: string[]) {}
+function part2(_input: string[]) {}
 
 function go(): void {
   timing('task', () => {
