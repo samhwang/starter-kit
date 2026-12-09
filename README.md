@@ -12,7 +12,6 @@ You can view them under the [`templates`](./templates) folders.
 | Hono                  | [`templates/hono`](./templates/hono)                                 | Hono server (Node)                          |
 | TS Lib                | [`templates/ts-lib`](./templates/ts-lib)                             | TS Library for publishing                   |
 | Advent of Code - Node | [`templates/aoc/ts-node`](./templates/aoc/ts-node)                   | Advent of Code with Node                    |
-| Advent of Code - Bun  | [`templates/aoc/ts-bun`](./templates/aoc/ts-bun)                     | Advent of Code with Bun                     |
 | Advent of Code - Go   | [`templates/aoc/go`](./templates/aoc/go)                             | Advent of Code with Go                      |
 | Advent of Code - Rust | [`templates/aoc/rust`](./templates/aoc/rust)                         | Advent of Code with Rust                    |
 

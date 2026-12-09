@@ -1,3 +1,0 @@
-[test]
-coverage = true
-coveragePathIgnorePatterns = ["bin/**", "**/*.config.*", "**/*.test.ts"]
